@@ -1,0 +1,19 @@
+using System;
+
+class Problema081 {
+    static void Main() {
+        int[,] m = new int[2, 2];
+        for (int f = 0; f < 2; f++) {
+            for (int c = 0; c < 2; c++) {
+                Console.Write($"Elemento [{f},{c}]: ");
+                m[f, c] = int.Parse(Console.ReadLine());
+            }
+        }
+        for (int f = 0; f < 2; f++) {
+            for (int c = 0; c < 2; c++) {
+                Console.Write(m[f, c] + " ");
+            }
+            Console.WriteLine();
+        }
+    }
+}
